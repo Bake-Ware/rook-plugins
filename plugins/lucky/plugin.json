@@ -1,5 +1,6 @@
 {
   "name": "lucky",
   "version": "0.3.1",
+  "description": "Lucky, a talking desk cat for children, as a device: say something in his voice, find him, play a song, set his volume.",
   "hub": {"module": "hub.py"}
 }

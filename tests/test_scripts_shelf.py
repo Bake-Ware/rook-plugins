@@ -224,7 +224,7 @@ asyncio.run(main())
 def test_saves_at_once_from_two_workers_on_one_machine_all_land(home, tmp_path):
     """Two processes, as two workers on one machine (one may run two), with the shelf not made yet."""
     (tmp_path / "saver.py").write_text(SAVER)
-    env = dict(os.environ, PYTHONPATH=os.pathsep.join(str(ROOT / p) for p in ("core/python", "protocol/python")))
+    env = dict(os.environ, PYTHONPATH=os.pathsep.join(os.path.join(os.environ["ROOK_CHECKOUT"], p) for p in ("core/python", "protocol/python")))
     savers = [subprocess.Popen([sys.executable, str(tmp_path / "saver.py"), str(PLUGIN / "worker.py"), who], env=env)
               for who in ("a", "b")]
     assert [s.wait() for s in savers] == [0, 0]

@@ -1,5 +1,6 @@
 {
   "name": "ring",
   "version": "0.2.0",
+  "description": "Ring doorbells and cameras as devices: pictures, live view, events, recordings and speech out, through a small bridge program on a machine at home. Goes with the cameras plugin.",
   "hub": {"module": "hub.py"}
 }

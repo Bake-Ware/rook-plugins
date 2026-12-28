@@ -1,6 +1,7 @@
 {
   "name": "cast",
   "version": "0.1.0",
+  "description": "Google Cast speakers (Google Home, Nest, Chromecast) as devices: speak on one, set its volume, play, pause and stop.",
   "hub": {"module": "hub.py"},
   "worker": {"python": {"module": "worker.py"}}
 }

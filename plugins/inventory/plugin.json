@@ -1,6 +1,7 @@
 {
   "name": "inventory",
   "version": "0.2.0",
+  "description": "Counts of things on hand, such as the pantry, parts and filament: location, expiry, low stock, who is using it, and the history of every change. Has a page under Work.",
   "hub": {"module": "hub.py"},
   "site": {
     "pages": [{"segment": "Work", "title": "Inventory", "file": "site/inventory.js"}]

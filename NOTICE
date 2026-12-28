@@ -1,0 +1,5 @@
+Rook plugins
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+plugins/ring/bridge runs on ring-client-api (https://github.com/dgreif/ring, MIT License) and the packages in its
+package-lock.json, installed by npm from the npm registry when the bridge is built; none is kept in this repository.

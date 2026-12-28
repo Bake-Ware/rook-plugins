@@ -1,6 +1,7 @@
 {
   "name": "browser-ext",
   "version": "0.2.0",
+  "description": "Agents act in a Chrome you already use, with your profile and sign-ins, through the Rook browser extension, until you press Stop.",
   "hub": {"module": "hub.py"},
   "worker": {"python": {"module": "worker.py"}}
 }
