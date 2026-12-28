@@ -1,6 +1,6 @@
 {
   "name": "library",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "A place to keep and find works of any kind (writing, images, CAD, audio, video, documents, datasets), with every version kept.",
   "hub": {"module": "hub.py"},
   "worker": {"python": {"module": "worker.py"}},
