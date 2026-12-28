@@ -36,7 +36,7 @@ A hub looks in a list of repositories, and you can add yours: Settings > Plugins
 setting `plugin_repos`. A repository needs no index, only a folder for each plugin, at its top or under
 `plugins/`, with a `plugin.json` that says its `name`, `version` and `description`. A repository of one plugin
 has `plugin.json` at its top. The format is in Rook's
-[docs/plugins.md](https://github.com/Bake-Ware/rook/blob/house-agent/docs/plugins.md).
+[docs/plugins.md](https://github.com/Bake-Ware/rook/blob/main/docs/plugins.md).
 
 ## Tests
 
