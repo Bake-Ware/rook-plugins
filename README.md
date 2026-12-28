@@ -9,6 +9,7 @@ out. Rook itself needs none of them.
 | [`cameras`](plugins/cameras) | What every camera shares, whatever its make: ask a question about a picture or a recording, find which room somebody is in, speak or ask there. Footage stays at home. |
 | [`cast`](plugins/cast) | Google Cast speakers (Google Home, Nest, Chromecast) as devices: speak on one, set its volume, play, pause and stop. |
 | [`inventory`](plugins/inventory) | Counts of things on hand, such as the pantry, parts and filament: location, expiry, low stock, who is using it, and the history of every change. Has a page under Work. |
+| [`library`](plugins/library) | A place to keep and find works of any kind, such as writing, images, CAD, audio and film, with every version kept. |
 | [`lucky`](plugins/lucky) | Lucky, a talking desk cat for children, as a device: say something in his voice, find him, play a song, set his volume. |
 | [`ring`](plugins/ring) | Ring doorbells and cameras as devices: pictures, live view, events, recordings and speech out, through a small bridge program on a machine at home. Goes with the cameras plugin. |
 | [`scripts`](plugins/scripts) | The script shelf: each machine's helper scripts in one local git repository, listed and saved by agents and run in place. |
